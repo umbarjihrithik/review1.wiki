@@ -25,6 +25,8 @@
 |2.|Automatic|
 |3.|Speed|
 |4.|Cost|
+## 1.2 Prioritize the indentified design objectives
+|Objectives|Compact|Automatic|Speed|Cost| 
  
 
 
